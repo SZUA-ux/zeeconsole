@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 630">
+<defs>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0v38" fill="none" stroke="#384133" stroke-width="1"/></pattern>
+ <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#141811" opacity=".45"/></pattern>
+ <pattern id="stripes" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(44)"><path d="M0 0v9" stroke="#baff42" stroke-width="2"/></pattern>
+ <linearGradient id="l" x2="0" y2="1"><stop stop-color="#e2ff77"/><stop offset="1" stop-color="#92e91c"/></linearGradient>
+ <linearGradient id="p" x2="0" y2="1"><stop stop-color="#ffc3ed"/><stop offset="1" stop-color="#eb80cc"/></linearGradient>
+ <filter id="drop" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="8" dy="19" stdDeviation="15" flood-opacity=".53"/></filter>
+ <path id="orbit" d="M108 329a235 235 0 1 1 470 0a235 235 0 1 1-470 0"/>
+</defs>
+<rect width="700" height="630" rx="8" fill="#1a2017"/>
+<rect x="18" y="18" width="664" height="594" rx="4" fill="url(#grid)" stroke="#384133"/>
+<circle cx="343" cy="329" r="248" fill="none" stroke="#777f64" stroke-dasharray="3 6"/>
+<circle cx="343" cy="329" r="218" fill="none" stroke="#46513d"/>
+<path d="M343 50v70m0 420v39M56 329h71m440 0h77" stroke="#a5ae8a" opacity=".7"/>
+<text fill="#b5c5a1" font-family="monospace" font-size="13" letter-spacing="5"><textPath href="#orbit" startOffset="16%">STRATEGY / PRODUCTION / EDITS / DISTRIBUTION /</textPath></text>
+<g transform="translate(153 128) rotate(-14 132 161)" filter="url(#drop)">
+ <rect width="264" height="326" rx="3" fill="#e9e5d3"/><rect x="12" y="12" width="240" height="302" fill="none" stroke="#242920"/>
+ <path d="M22 66h221M22 265h221" stroke="#292c20"/>
+ <text x="24" y="43" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="3" fill="#22291b">THE CONTENT PLAN</text>
+ <circle cx="120" cy="162" r="64" fill="url(#l)"/><circle cx="120" cy="162" r="64" fill="url(#dots)"/>
+ <path d="M67 214l102-102m-121 77l81-81m-32 115l85-85" stroke="#203116" stroke-width="2"/>
+ <path d="M210 90v150m-8-141h16m-16 19h16m-16 19h16m-16 19h16m-16 19h16m-16 19h16m-16 19h16m-16 19h16" stroke="#253020"/>
+ <text x="24" y="290" font-family="monospace" font-size="11" letter-spacing="2" fill="#292e23">CONCEPT → CUT → CHANNEL</text>
+</g>
+<g transform="translate(353 167) rotate(14 101 172)" filter="url(#drop)">
+ <rect x="0" y="0" width="202" height="344" rx="16" fill="#0d100d" stroke="#667456" stroke-width="2"/>
+ <rect x="9" y="11" width="184" height="322" rx="10" fill="url(#p)"/>
+ <path d="M9 214q44-41 92 0 49 42 92-4v92q-46 32-92-2-52-36-92-1Z" fill="#2d1833"/>
+ <path d="M9 214q44-41 92 0 49 42 92-4v92q-46 32-92-2-52-36-92-1Z" fill="url(#dots)"/>
+ <circle cx="101" cy="146" r="54" fill="#e5ff6d" stroke="#1a2115" stroke-width="1.5"/>
+ <path d="M87 120l35 26-35 26Z" fill="#151b13"/>
+ <text x="24" y="47" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="2" fill="#362139">SOCIAL FIRST</text>
+ <path d="M26 302h146" stroke="#2d1833"/><path d="M25 302h96" stroke="#f6ffab" stroke-width="3"/><circle cx="121" cy="302" r="5" fill="#242115"/>
+</g>
+<g transform="translate(479 395) rotate(-9)" filter="url(#drop)">
+ <rect width="137" height="76" rx="3" fill="url(#l)" stroke="#293a17"/>
+ <path d="M16 55l24-20 18 8 26-18 15 7 21-16" fill="none" stroke="#171d14" stroke-width="3"/><path d="M105 16h15v15" fill="none" stroke="#171d14" stroke-width="2"/>
+</g>
+<g transform="translate(94 426) rotate(10)" filter="url(#drop)">
+ <path d="M0 1h110v74H0z" fill="#242d1c" stroke="#a5eb45"/>
+ <path d="M8 8h94v59H8z" fill="url(#stripes)"/>
+ <path d="M39 22v32l28-16Z" fill="#f0f8dc" stroke="#162014" stroke-width="3"/>
+</g>
+<circle cx="568" cy="104" r="31" fill="#baff42" stroke="#1b2414"/>
+<path d="M568 86v36m-18-18h36m-31-13 26 26m0-26-26 26" stroke="#1a2115" stroke-width="2"/>
+<path d="M38 43h22m-11-11v22m591 533h22m-11-11v22" stroke="#b9c9a8"/>
+</svg>
